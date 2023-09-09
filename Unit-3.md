@@ -414,10 +414,10 @@ HTML
 <script src="app.js"></script>
 ```
 
-The `<script>` element could be placed in the `<head> or elsewhere in the `<body>. However, putting `<script> element at the end of the `<body> section enables all the page content to display on the screen first, and then load the script.
+The `<script>` element could be placed in the `<head>` or elsewhere in the `<body>. However, putting `<script>` element at the end of the `<body>` section enables all the page content to display on the screen first, and then load the script.
 
 Add fault tolerance
-In your HTML file, add a `<noscript> element after the closing `</script> tag, which can be used to show a message if JavaScript is deactivated.
+In your HTML file, add a `<noscript>` element after the closing `</script>` tag, which can be used to show a message if JavaScript is deactivated.
 
 HTML
 
@@ -426,7 +426,7 @@ HTML
 <noscript>You need to enable JavaScript to view the full site.</noscript>
 ```
 
-Adding the `<noscript> element is an example of fault tolerance or graceful degradation. By using the `<noscript> element, your code can detect and plan for when a feature isn't supported or available.
+Adding the `<noscript>` element is an example of fault tolerance or graceful degradation. By using the `<noscript>` element, your code can detect and plan for when a feature isn't supported or available.
 
 Save your changes with the keyboard shortcut Control+S on Windows or Command+S on macOS.
 
@@ -445,9 +445,9 @@ JavaScript
 
 Add a button
 
-You need a way to let your users switch between the light and dark themes in your web page. In this exercise, you'll implement that functionality with an HTML `<button> element.
+You need a way to let your users switch between the light and dark themes in your web page. In this exercise, you'll implement that functionality with an HTML `<button>` element.
 
-In your HTML file, add a `<button> element. Put the button at the end of the list inside of a `<div> element.
+In your HTML file, add a `<button>` element. Put the button at the end of the list inside of a `<div>` element.
 
 ```html
 <ul>
@@ -461,7 +461,7 @@ In your HTML file, add a `<button> element. Put the button at the end of the lis
 <script src="app.js"></script>
 ```
 
-Notice that the <button> element in this example has a class attribute that you'll use to apply CSS styles.
+Notice that the `<button>` element in this example has a class attribute that you'll use to apply CSS styles.
 
 In your CSS file, add a new rule with a .btn class selector for your HTML button. To make the button colors different from the general light or dark theme colors, set the color and background-color properties in this rule. They'll override the default ones set in the body rule of your CSS file.
 
@@ -532,7 +532,7 @@ switcher.addEventListener('click', function() {
 });
 ```
 
-In the preceding code, you used the toggle method to modify the `<body> element's class attribute. This method automatically adds or removes the light-theme and dark-theme classes. This code applies the dark styles instead of light styles on click, and then light styles instead of dark if you click again.
+In the preceding code, you used the toggle method to modify the `<body>` element's class attribute. This method automatically adds or removes the light-theme and dark-theme classes. This code applies the dark styles instead of light styles on click, and then light styles instead of dark if you click again.
 
 However, the label for the button also needs to be updated to show the correct theme, so you need to add an if statement to determine the current theme, and update the button label.
 
