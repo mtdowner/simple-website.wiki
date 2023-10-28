@@ -3,14 +3,18 @@
 ## Unit 3 of 7
 
 Exercise - Add basic HTML to your web app
+
 Completed
+
 100 XP
+
 10 minutes
+
 At the moment, your website has an empty HTML file. Let's add some code! The goal is to use hypertext markup language (HTML) to describe the web page your customers' browsers should display. Wouldn't it be nice to have a starting template? Editors can conveniently fill in some of the typical boilerplate or HTML structure for you.
 
 In this unit, you add basic HTML content, open the HTML page in a browser, and get your first look at the developer tools.
 
-Add some HTML code
+## Add some HTML code
 Visual Studio Code provides basic support for HTML programming out of the box. There's syntax highlighting, smart completions with IntelliSense, and customizable formatting.
 
 Open your website in Visual Studio Code, then open the index.html file by selecting the index.html file in Explorer.
@@ -40,7 +44,7 @@ Edit your code so that it resembles the following. Then save the file by selecti
 </html>
 ```
 
-There have been different versions of HTML. The doctype `<!DOCTYPE html> indicates this HTML document contains HTML5 code.
+There have been different versions of HTML. The doctype `<!DOCTYPE html>` indicates this HTML document contains HTML5 code.
 
 While we aren't going to delve deeply into the meaning of all the HTML elements, we'll point out a few important items. The meta tag indicates metadata information that won't typically be visible to the viewer unless they view the source code in their browser. Meta elements or tags provide descriptive information about the webpage. For example, they help search engines process which information in your webpages to return in search results.
 
