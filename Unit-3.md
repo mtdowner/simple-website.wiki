@@ -1,5 +1,3 @@
-# simple-website
-
 ## Unit 3 of 7
 
 Exercise - Add basic HTML to your web app
